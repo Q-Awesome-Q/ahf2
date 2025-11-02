@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appalachian Health Foundation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <nav class="nav-header">
+        <div class="nav-container">
+            <div class="nav-content">
+                <!-- Logo/Brand -->
+                <div class="nav-logo">
+                    <button onclick="navigateTo('about')" class="logo-btn">
+                        <span>AHF</span>
+                    </button>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="nav-desktop">
+                    <button onclick="navigateTo('about')" class="nav-link" data-page="about">
+                        About
+                    </button>
+                    <button onclick="navigateTo('research')" class="nav-link" data-page="research">
+                        Research
+                    </button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="nav-mobile-btn">
+                    <button onclick="toggleMobileMenu()" class="menu-toggle">
+                        <svg class="menu-icon" id="menu-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="3" y1="12" x2="21" y2="12"></line>
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <line x1="3" y1="18" x2="21" y2="18"></line>
+                        </svg>
+                        <svg class="close-icon" id="close-icon" style="display: none;" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mobile Navigation -->
+            <div class="nav-mobile" id="mobile-menu">
+                <div class="nav-mobile-content">
+                    <button onclick="navigateTo('about')" class="nav-link-mobile" data-page="about">
+                        About
+                    </button>
+                    <button onclick="navigateTo('research')" class="nav-link-mobile" data-page="research">
+                        Research
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Page -->
+    <main id="about-page" class="page active">
+        <!-- Hero Section -->
+        <section class="hero">
+            <img src="https://images.unsplash.com/photo-1648197749844-075b7ea9d30d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxhcHBhbGFjaGlhbiUyMG1vdW50YWlucyUyMHJ1cmFsfGVufDF8fHx8MTc2MjAzNzQzM3ww&ixlib=rb-4.1.0&q=80&w=1080" alt="Appalachian Mountains" class="hero-image">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Appalachian Health Foundation</h1>
+                <p class="hero-text">
+                    Committed to improving health equity in rural Appalachia.
+                </p>
+            </div>
+        </section>
+
+        <!-- Mission Statement -->
+        <section class="mission-section">
+            <div class="container-md">
+                <h2 class="section-title">Our Mission</h2>
+                <p class="mission-intro">
+                    Our mission is to help close the gap in healthcare access and outcomes for residents facing significant economic, geographic, and social barriers.
+                </p>
+                <div class="mission-box">
+                    <p class="mission-text">
+                        In Southwest Virginia, <span class="highlight">43.4% of residents</span> live on incomes below twice the federal poverty line. Many live in medically underserved areas with limited access to healthcare providers, hospitals, or public health resources.
+                    </p>
+                    <p class="mission-text">
+                        These challenges have contributed to high rates of chronic illness, lower life expectancy, and poorer overall health outcomes compared to the rest of Virginia and the nation. At AHF, we believe everyone deserves access to quality care, regardless of where they live.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Areas -->
+        <section class="core-areas-section">
+            <div class="container-lg">
+                <h2 class="section-title">Our Core Areas of Action</h2>
+                <p class="section-subtitle">
+                    To address health disparities in Appalachia, we focus on five interconnected areas of work that inform, support, and strengthen our mission.
+                </p>
+                <div class="cards-grid">
+                    <!-- Research Card -->
+                    <div class="card">
+                        <div class="card-header gradient-blue">
+                            <div class="card-pattern pattern-1"></div>
+                            <div class="card-pattern pattern-2"></div>
+                            <svg class="card-icon" xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <path d="m21 21-4.35-4.35"></path>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Research</h3>
+                            <p class="card-description">
+                                Conducting independent research to identify patterns in disease prevalence and health outcomes.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Awareness Card -->
+                    <div class="card">
+                        <div class="card-header gradient-purple">
+                            <div class="card-pattern pattern-1"></div>
+                            <div class="card-pattern pattern-2"></div>
+                            <svg class="card-icon" xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Awareness</h3>
+                            <p class="card-description">
+                                Raising awareness about rural health disparities through social media and education.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Advocacy Card -->
+                    <div class="card">
+                        <div class="card-header gradient-green">
+                            <div class="card-pattern pattern-1"></div>
+                            <div class="card-pattern pattern-2"></div>
+                            <svg class="card-icon" xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                                <circle cx="9" cy="7" r="4"></circle>
+                                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Advocacy</h3>
+                            <p class="card-description">
+                                Advocating for policy solutions that support rural health equity at all levels of government.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Fundraising Card -->
+                    <div class="card">
+                        <div class="card-header gradient-orange">
+                            <div class="card-pattern pattern-1"></div>
+                            <div class="card-pattern pattern-2"></div>
+                            <svg class="card-icon" xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="12" y1="1" x2="12" y2="23"></line>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Fundraising</h3>
+                            <p class="card-description">
+                                Raising funds to support programs that improve health access in underserved communities.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Community Partnerships Card -->
+                    <div class="card">
+                        <div class="card-header gradient-red">
+                            <div class="card-pattern pattern-1"></div>
+                            <div class="card-pattern pattern-2"></div>
+                            <svg class="card-icon" xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+                            </svg>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Community Partnerships</h3>
+                            <p class="card-description">
+                                Partnering with local providers and organizations to support and expand existing efforts.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta-section">
+            <div class="container-md">
+                <h2 class="cta-title">Join Us in Making a Difference</h2>
+                <p class="cta-text">
+                    Together, we can improve health equity and access to quality care for all Appalachian communities.
+                </p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary">Donate</button>
+                    <button class="btn btn-secondary">Get Involved</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container-lg">
+                <h3 class="footer-title">Appalachian Health Foundation</h3>
+                <p class="footer-subtitle">Improving health equity in rural Appalachia</p>
+                <p class="footer-citation">
+                    <sup>1</sup>Health Wagon. Disparities in Appalachian health care. From 
+                    <a href="https://thehealthwagon.org/disparities-in-appalachian-health-care/" target="_blank" rel="noopener noreferrer" class="footer-link">
+                        https://thehealthwagon.org/disparities-in-appalachian-health-care/
+                    </a>
+                </p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Research Page -->
+    <main id="research-page" class="page">
+        <!-- Hero Section -->
+        <section class="hero hero-research">
+            <img src="https://images.unsplash.com/photo-1758691462668-046fd85ceac9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxtZWRpY2FsJTIwcmVzZWFyY2glMjBkYXRhfGVufDF8fHx8MTc2MTkyMDQyNXww&ixlib=rb-4.1.0&q=80&w=1080" alt="Research and Data" class="hero-image">
+            <div class="hero-overlay-gradient"></div>
+            <div class="hero-content">
+                <h1>Research & Data</h1>
+                <p class="hero-text">
+                    Understanding health challenges through rigorous research to drive meaningful change.
+                </p>
+            </div>
+        </section>
+
+        <!-- Research Overview -->
+        <section class="research-overview">
+            <div class="container-md">
+                <h2 class="section-title">Our Research Approach</h2>
+                <p class="research-intro">
+                    We conduct independent research to understand the full scope of health challenges facing Appalachian communities. By analyzing publicly available datasets and identifying patterns in disease prevalence, health outcomes, and social determinants of health, we inform the public, shape policy recommendations, and guide our priorities.
+                </p>
+
+                <!-- Research Areas -->
+                <div class="research-areas-grid">
+                    <div class="research-area-card">
+                        <div class="research-area-header">
+                            <div class="research-icon-box">
+                                <svg class="research-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="18" y1="20" x2="18" y2="10"></line>
+                                    <line x1="12" y1="20" x2="12" y2="4"></line>
+                                    <line x1="6" y1="20" x2="6" y2="14"></line>
+                                </svg>
+                            </div>
+                            <h3 class="research-area-title">Disease Prevalence</h3>
+                        </div>
+                        <p class="research-area-description">
+                            Analyzing patterns of chronic disease including diabetes, heart disease, and respiratory conditions in Appalachian communities.
+                        </p>
+                    </div>
+
+                    <div class="research-area-card">
+                        <div class="research-area-header">
+                            <div class="research-icon-box">
+                                <svg class="research-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="18" y1="20" x2="18" y2="10"></line>
+                                    <line x1="12" y1="20" x2="12" y2="4"></line>
+                                    <line x1="6" y1="20" x2="6" y2="14"></line>
+                                </svg>
+                            </div>
+                            <h3 class="research-area-title">Health Outcomes</h3>
+                        </div>
+                        <p class="research-area-description">
+                            Examining life expectancy, mortality rates, and quality of life indicators across rural Southwest Virginia.
+                        </p>
+                    </div>
+
+                    <div class="research-area-card">
+                        <div class="research-area-header">
+                            <div class="research-icon-box">
+                                <svg class="research-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="18" y1="20" x2="18" y2="10"></line>
+                                    <line x1="12" y1="20" x2="12" y2="4"></line>
+                                    <line x1="6" y1="20" x2="6" y2="14"></line>
+                                </svg>
+                            </div>
+                            <h3 class="research-area-title">Social Determinants of Health</h3>
+                        </div>
+                        <p class="research-area-description">
+                            Understanding how poverty, education, housing, and access to transportation impact health in the region.
+                        </p>
+                    </div>
+
+                    <div class="research-area-card">
+                        <div class="research-area-header">
+                            <div class="research-icon-box">
+                                <svg class="research-icon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="18" y1="20" x2="18" y2="10"></line>
+                                    <line x1="12" y1="20" x2="12" y2="4"></line>
+                                    <line x1="6" y1="20" x2="6" y2="14"></line>
+                                </svg>
+                            </div>
+                            <h3 class="research-area-title">Healthcare Access</h3>
+                        </div>
+                        <p class="research-area-description">
+                            Mapping healthcare deserts and identifying barriers to accessing primary care, specialists, and emergency services.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Data Sources -->
+        <section class="data-sources-section">
+            <div class="container-md">
+                <h2 class="section-title">Data Sources</h2>
+                <p class="section-subtitle">
+                    Our research draws from trusted, publicly available datasets:
+                </p>
+                <div class="data-sources-grid">
+                    <div class="data-source-item">
+                        <svg class="data-source-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                        </svg>
+                        <span class="data-source-text">National Institutes of Health (NIH)</span>
+                    </div>
+                    <div class="data-source-item">
+                        <svg class="data-source-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                        </svg>
+                        <span class="data-source-text">Centers for Disease Control and Prevention (CDC)</span>
+                    </div>
+                    <div class="data-source-item">
+                        <svg class="data-source-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                        </svg>
+                        <span class="data-source-text">Virginia Department of Health</span>
+                    </div>
+                    <div class="data-source-item">
+                        <svg class="data-source-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                        </svg>
+                        <span class="data-source-text">Local Health Departments</span>
+                    </div>
+                    <div class="data-source-item">
+                        <svg class="data-source-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                        </svg>
+                        <span class="data-source-text">U.S. Census Bureau</span>
+                    </div>
+                    <div class="data-source-item">
+                        <svg class="data-source-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+                            <polyline points="14 2 14 8 20 8"></polyline>
+                        </svg>
+                        <span class="data-source-text">Health Resources and Services Administration (HRSA)</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Research Findings -->
+        <section class="research-findings">
+            <div class="container-lg">
+                <h2 class="section-title">Research Findings</h2>
+                <p class="section-subtitle">
+                    Our latest studies and reports on health equity in Appalachia
+                </p>
+
+                <!-- Tabs -->
+                <div class="tabs">
+                    <div class="tabs-list">
+                        <button class="tab-trigger active" data-tab="featured" onclick="switchTab('featured')">Featured</button>
+                        <button class="tab-trigger" data-tab="recent" onclick="switchTab('recent')">Recent</button>
+                        <button class="tab-trigger" data-tab="impact" onclick="switchTab('impact')">Impact</button>
+                    </div>
+
+                    <div class="tab-content active" id="featured-tab">
+                        <div class="tab-empty">
+                            <svg class="tab-icon" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                            </svg>
+                            <p class="tab-empty-text">Featured research findings will be published here.</p>
+                            <p class="tab-empty-subtext">Check back soon for our latest studies and reports.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="recent-tab">
+                        <div class="tab-empty">
+                            <svg class="tab-icon" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path>
+                                <polyline points="14 2 14 8 20 8"></polyline>
+                            </svg>
+                            <p class="tab-empty-text">Recent research findings will be published here.</p>
+                            <p class="tab-empty-subtext">Check back soon for our latest studies and reports.</p>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="impact-tab">
+                        <div class="tab-empty">
+                            <svg class="tab-icon" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="18" y1="20" x2="18" y2="10"></line>
+                                <line x1="12" y1="20" x2="12" y2="4"></line>
+                                <line x1="6" y1="20" x2="6" y2="14"></line>
+                            </svg>
+                            <p class="tab-empty-text">Impact assessments and policy outcomes will be featured here.</p>
+                            <p class="tab-empty-subtext">We'll share how our research influences policy and community health.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How Research Drives Action -->
+        <section class="research-action">
+            <div class="container-md">
+                <h2 class="section-title">How Our Research Drives Action</h2>
+                <div class="action-grid">
+                    <div class="action-item">
+                        <div class="action-number">1</div>
+                        <h3 class="action-title">Inform the Public</h3>
+                        <p class="action-description">
+                            Share findings through accessible reports and social media to raise awareness.
+                        </p>
+                    </div>
+                    <div class="action-item">
+                        <div class="action-number">2</div>
+                        <h3 class="action-title">Shape Policy</h3>
+                        <p class="action-description">
+                            Provide evidence-based recommendations to policymakers at all levels of government.
+                        </p>
+                    </div>
+                    <div class="action-item">
+                        <div class="action-number">3</div>
+                        <h3 class="action-title">Guide Our Work</h3>
+                        <p class="action-description">
+                            Direct our programs and partnerships toward the most pressing needs in the community.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
